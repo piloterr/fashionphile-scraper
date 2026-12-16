@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fashionphile Product API](#fashionphile-product-api) | `/v2/fashionphile/product` | 1 | Load one Fashionphile product from a handle or a product URL. Keywords and search URLs belong on the search endpoint. |
-| [Fashionphile Search API](#fashionphile-search-api) | `/v2/fashionphile/search` | 1 | Search Fashionphile by keywords, a search URL, a collection URL, or a products.json URL. A product handle or product URL belongs on the product endpoint. |
+| [Fashionphile Product API](#fashionphile-product-api) | `/v2/fashionphile/product` | 100 | Load one Fashionphile product from a handle or a product URL. Keywords and search URLs belong on the search endpoint. |
+| [Fashionphile Search API](#fashionphile-search-api) | `/v2/fashionphile/search` | 100 | Search Fashionphile by keywords, a search URL, a collection URL, or a products.json URL. A product handle or product URL belongs on the product endpoint. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Load one Fashionphile product from a handle or a product URL. Keywords and search URLs belong on the search endpoint.
 
-`GET | POST https://api.piloterr.com/v2/fashionphile/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fashionphile/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -196,7 +196,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Fashionphile by keywords, a search URL, a collection URL, or a products.json URL. A product handle or product URL belongs on the product endpoint.
 
-`GET | POST https://api.piloterr.com/v2/fashionphile/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fashionphile/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -381,7 +381,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/fashionphile/product` **1**, `/v2/fashionphile/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/fashionphile/product` **100**, `/v2/fashionphile/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fashionphile API return?
 
